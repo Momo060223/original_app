@@ -1,0 +1,159 @@
+body {
+    background-color: #edf2f4;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    max-width: 980px;
+    margin: 30px auto;
+}
+
+.list_area {
+    display: flex;
+    justify-content: space-between; /* 左右に隙間を作る */
+    align-items: flex-start;         /* 上揃え */
+    flex-wrap: nowrap;               /* 折り返さない */
+    gap: 20px;   
+}
+
+.list_form {
+    display: flex;           /* Flexコンテナにする */
+    flex-direction: column;  /* 子要素を縦に並べる */
+    align-items: flex-start; /* 左揃え */
+    gap: 10px;       
+}
+
+.list_form h2 {
+    margin-bottom: 3px !important;;  /* 以前は10pxや20pxなら、小さくして距離を縮める */
+}
+
+
+.list_form input[type="text"]{
+    width: 100%;        /* 横幅をフォームいっぱいに */
+    box-sizing: border-box;
+}.
+
+.list_form input[type="datetime-local"],.list_form button,.list_form input[type="submit"],
+.list_form label{
+    width: 100%;        /* 横幅をフォームいっぱいに */
+    box-sizing: border-box;
+}
+
+.list_form input[type="submit"],.deadline_area button,.search_area button{
+    border-radius: 5px;
+    border: none;
+    padding: 5px 20px;
+    background-color: #38B000;
+    color: #fefefe;
+    font-weight: bold;
+}
+
+.list_show {
+    width: 55%;
+}
+
+.list_item {
+    background-color: #fefefe;
+    border-radius: 5px;
+    padding: 10px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.item_content {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #666666;
+}
+
+.deadline_text {
+    font-weight: bold;
+}
+
+.list_title {
+    font-size: 14px;
+    text-align: left;
+    word-wrap: break-word;
+    color: #000;
+}
+
+.btn_area {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.edit_form input,
+.del_area input {
+    border-radius: 5px;
+    border: none;
+    padding: 5px 12px;
+    font-weight: bold;
+}
+
+.edit_form input {
+    background-color: #38B000;
+    color: #fefefe;
+}
+
+.del_area input {
+    background-color: #d64045;
+    color: #fefefe;
+}
+
+.add_area form {
+    display: flex;           /* フォームをFlexコンテナにする */
+    flex-direction: column;  /* 子要素を縦に並べる */
+    align-items: flex-start; /* 左揃え */
+    gap: 10px;               /* 上下の間隔 */
+}
+
+.add_area {
+    margin-top: 0;  /* もともと50pxくらいある場合は0に */
+}
+
+.add_area form label,
+.add_area form input,
+.add_area form button {
+    width: 100%;             /* 横幅をフォームいっぱいに揃える */
+    box-sizing: border-box;
+}
+
+.deadline_area form {
+    display: flex;           /* フォームをFlexコンテナにする */
+    flex-direction: column;  /* 子要素を縦に並べる */
+    align-items: flex-start; /* 左揃え */
+    gap: 8px;               /* 上下の間隔 */
+}
+
+.deadline_area form + form {
+    margin-top: 20px;  /* 直前のフォームの下に隙間を追加 */
+}
+
+.deadline_area form label,
+.deadline_area form input,
+.deadline_area form button {
+    width: 100%;             /* 横幅をフォームいっぱいに揃える */
+    box-sizing: border-box;
+}
+
+.search_area form {
+    display: flex;           /* フォームをFlexコンテナにする */
+    flex-direction: column;  /* 子要素を縦に並べる */
+    align-items: flex-start; /* 左揃え */
+    gap: 10px;               /* 上下の間隔 */
+}
+
+.search_area form input,
+.search_area form button {
+    width: 100%;             /* 横幅をフォームいっぱいに揃える */
+    box-sizing: border-box;
+}
+
